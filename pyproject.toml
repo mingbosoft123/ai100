@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "growthops"
+version = "0.1.0"
+description = "AI 增长部门 Phase 1：确定性核心（事件模型/指标字典/归因引擎/编排/评估/台账）+ 规则版执行 Agent"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
